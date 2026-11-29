@@ -2,7 +2,7 @@
   "source": "tenki.jp 気圧予報",
   "cities": {
     "iwata": {
-      "announced": "29日06:00",
+      "announced": "29日12:00",
       "today": {
         "month": 11,
         "day": 29,
@@ -16,7 +16,7 @@
         "month": 11,
         "day": 30,
         "trend": "下降",
-        "effect": "大",
+        "effect": "中",
         "weather": "晴",
         "max_hpa": 1028,
         "min_hpa": 1026
@@ -80,7 +80,7 @@
         },
         {
           "h": 14,
-          "p": 1019
+          "p": 1018
         },
         {
           "h": 15,
@@ -227,7 +227,7 @@
         {
           "date": "12/2",
           "dow": "水",
-          "trend": "下降",
+          "trend": "上昇",
           "effect": "中"
         },
         {
@@ -239,7 +239,7 @@
         {
           "date": "12/4",
           "dow": "金",
-          "trend": "上昇",
+          "trend": "下降",
           "effect": "中"
         },
         {
@@ -270,7 +270,7 @@
       "name": "磐田市"
     },
     "fukuroi": {
-      "announced": "29日06:00",
+      "announced": "29日12:00",
       "today": {
         "month": 11,
         "day": 29,
@@ -284,7 +284,7 @@
         "month": 11,
         "day": 30,
         "trend": "下降",
-        "effect": "大",
+        "effect": "中",
         "weather": "晴",
         "max_hpa": 1028,
         "min_hpa": 1026
@@ -340,7 +340,7 @@
         },
         {
           "h": 12,
-          "p": 1016
+          "p": 1017
         },
         {
           "h": 13,
@@ -495,7 +495,7 @@
         {
           "date": "12/2",
           "dow": "水",
-          "trend": "下降",
+          "trend": "上昇",
           "effect": "中"
         },
         {
@@ -507,7 +507,7 @@
         {
           "date": "12/4",
           "dow": "金",
-          "trend": "上昇",
+          "trend": "下降",
           "effect": "中"
         },
         {
@@ -538,6 +538,6 @@
       "name": "袋井市"
     }
   },
-  "updated_at": "2026-11-29T12:03:45.326849+09:00",
-  "updated_label": "12:03"
+  "updated_at": "2026-11-29T15:03:45.744760+09:00",
+  "updated_label": "15:03"
 }
