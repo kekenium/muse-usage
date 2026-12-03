@@ -2,7 +2,7 @@
   "source": "tenki.jp 気圧予報",
   "cities": {
     "iwata": {
-      "announced": "03日00:00",
+      "announced": "03日06:00",
       "today": {
         "month": 12,
         "day": 3,
@@ -246,31 +246,31 @@
           "date": "12/9",
           "dow": "水",
           "trend": "上昇",
-          "effect": "中"
+          "effect": "大"
         },
         {
           "date": "12/10",
           "dow": "木",
-          "trend": "上昇",
+          "trend": "下降",
           "effect": "中"
         },
         {
           "date": "12/11",
           "dow": "金",
           "trend": "下降",
-          "effect": "中"
+          "effect": "大"
         },
         {
           "date": "12/12",
           "dow": "土",
-          "trend": "下降",
-          "effect": "中"
+          "trend": "上昇",
+          "effect": "大"
         }
       ],
       "name": "磐田市"
     },
     "fukuroi": {
-      "announced": "03日00:00",
+      "announced": "03日06:00",
       "today": {
         "month": 12,
         "day": 3,
@@ -514,30 +514,30 @@
           "date": "12/9",
           "dow": "水",
           "trend": "上昇",
-          "effect": "中"
+          "effect": "大"
         },
         {
           "date": "12/10",
           "dow": "木",
-          "trend": "上昇",
+          "trend": "下降",
           "effect": "中"
         },
         {
           "date": "12/11",
           "dow": "金",
           "trend": "下降",
-          "effect": "中"
+          "effect": "大"
         },
         {
           "date": "12/12",
           "dow": "土",
-          "trend": "下降",
-          "effect": "中"
+          "trend": "上昇",
+          "effect": "大"
         }
       ],
       "name": "袋井市"
     }
   },
-  "updated_at": "2026-12-03T06:03:44.993249+09:00",
-  "updated_label": "06:03"
+  "updated_at": "2026-12-03T09:03:45.633169+09:00",
+  "updated_label": "09:03"
 }
