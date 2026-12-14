@@ -2,13 +2,13 @@
   "source": "tenki.jp 気圧予報",
   "cities": {
     "iwata": {
-      "announced": "14日12:00",
+      "announced": "14日18:00",
       "today": {
         "month": 12,
         "day": 14,
         "trend": "上昇",
-        "effect": "大",
-        "weather": "曇のち雨",
+        "effect": "中",
+        "weather": "雨",
         "max_hpa": 1019,
         "min_hpa": 1011
       },
@@ -17,7 +17,7 @@
         "day": 15,
         "trend": "上昇",
         "effect": "中",
-        "weather": "曇一時雨",
+        "weather": "雨のち曇",
         "max_hpa": 1025,
         "min_hpa": 1018
       },
@@ -112,7 +112,7 @@
         },
         {
           "h": 22,
-          "p": 1016
+          "p": 1017
         },
         {
           "h": 23,
@@ -162,7 +162,7 @@
         },
         {
           "h": 10,
-          "p": 1022
+          "p": 1023
         },
         {
           "h": 11,
@@ -228,13 +228,13 @@
           "date": "12/17",
           "dow": "木",
           "trend": "下降",
-          "effect": "大"
+          "effect": "中"
         },
         {
           "date": "12/18",
           "dow": "金",
           "trend": "上昇",
-          "effect": "大"
+          "effect": "中"
         },
         {
           "date": "12/19",
@@ -251,8 +251,8 @@
         {
           "date": "12/21",
           "dow": "月",
-          "trend": "下降",
-          "effect": "大"
+          "trend": "上昇",
+          "effect": "中"
         },
         {
           "date": "12/22",
@@ -264,19 +264,19 @@
           "date": "12/23",
           "dow": "水",
           "trend": "下降",
-          "effect": "中"
+          "effect": "小"
         }
       ],
       "name": "磐田市"
     },
     "fukuroi": {
-      "announced": "14日12:00",
+      "announced": "14日18:00",
       "today": {
         "month": 12,
         "day": 14,
         "trend": "上昇",
-        "effect": "大",
-        "weather": "曇のち雨",
+        "effect": "中",
+        "weather": "雨時々曇",
         "max_hpa": 1019,
         "min_hpa": 1011
       },
@@ -285,8 +285,8 @@
         "day": 15,
         "trend": "上昇",
         "effect": "中",
-        "weather": "曇一時雨",
-        "max_hpa": 1025,
+        "weather": "雨のち曇",
+        "max_hpa": 1026,
         "min_hpa": 1018
       },
       "hourly_today": [
@@ -478,7 +478,7 @@
         },
         {
           "h": 22,
-          "p": 1025
+          "p": 1026
         },
         {
           "h": 23,
@@ -496,13 +496,13 @@
           "date": "12/17",
           "dow": "木",
           "trend": "下降",
-          "effect": "大"
+          "effect": "中"
         },
         {
           "date": "12/18",
           "dow": "金",
           "trend": "上昇",
-          "effect": "大"
+          "effect": "中"
         },
         {
           "date": "12/19",
@@ -519,8 +519,8 @@
         {
           "date": "12/21",
           "dow": "月",
-          "trend": "下降",
-          "effect": "大"
+          "trend": "上昇",
+          "effect": "中"
         },
         {
           "date": "12/22",
@@ -532,12 +532,12 @@
           "date": "12/23",
           "dow": "水",
           "trend": "下降",
-          "effect": "中"
+          "effect": "小"
         }
       ],
       "name": "袋井市"
     }
   },
-  "updated_at": "2026-12-14T16:33:25.390098+09:00",
-  "updated_label": "16:33"
+  "updated_at": "2026-12-14T19:33:07.317676+09:00",
+  "updated_label": "19:33"
 }
