@@ -2,7 +2,7 @@
   "source": "tenki.jp 気圧予報",
   "cities": {
     "iwata": {
-      "announced": "01日12:00",
+      "announced": "01日18:00",
       "today": {
         "month": 1,
         "day": 1,
@@ -16,7 +16,7 @@
         "month": 1,
         "day": 2,
         "trend": "下降",
-        "effect": "大",
+        "effect": "中",
         "weather": "晴",
         "max_hpa": 1014,
         "min_hpa": 1011
@@ -150,7 +150,7 @@
         },
         {
           "h": 7,
-          "p": 1012
+          "p": 1013
         },
         {
           "h": 8,
@@ -252,25 +252,25 @@
           "date": "1/8",
           "dow": "金",
           "trend": "上昇",
-          "effect": "中"
+          "effect": "大"
         },
         {
           "date": "1/9",
           "dow": "土",
-          "trend": "上昇",
+          "trend": "下降",
           "effect": "中"
         },
         {
           "date": "1/10",
           "dow": "日",
           "trend": "下降",
-          "effect": "大"
+          "effect": "中"
         }
       ],
       "name": "磐田市"
     },
     "fukuroi": {
-      "announced": "01日12:00",
+      "announced": "01日18:00",
       "today": {
         "month": 1,
         "day": 1,
@@ -454,7 +454,7 @@
         },
         {
           "h": 16,
-          "p": 1011
+          "p": 1012
         },
         {
           "h": 17,
@@ -462,7 +462,7 @@
         },
         {
           "h": 18,
-          "p": 1012
+          "p": 1013
         },
         {
           "h": 19,
@@ -520,24 +520,24 @@
           "date": "1/8",
           "dow": "金",
           "trend": "上昇",
-          "effect": "中"
+          "effect": "大"
         },
         {
           "date": "1/9",
           "dow": "土",
-          "trend": "上昇",
+          "trend": "下降",
           "effect": "中"
         },
         {
           "date": "1/10",
           "dow": "日",
           "trend": "下降",
-          "effect": "大"
+          "effect": "中"
         }
       ],
       "name": "袋井市"
     }
   },
-  "updated_at": "2027-01-01T16:33:08.218706+09:00",
-  "updated_label": "16:33"
+  "updated_at": "2027-01-01T19:33:08.171253+09:00",
+  "updated_label": "19:33"
 }
