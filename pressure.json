@@ -2,11 +2,11 @@
   "source": "tenki.jp 気圧予報",
   "cities": {
     "iwata": {
-      "announced": "02日06:00",
+      "announced": "02日12:00",
       "today": {
         "month": 1,
         "day": 2,
-        "trend": "下降",
+        "trend": "上昇",
         "effect": "中",
         "weather": "晴",
         "max_hpa": 1015,
@@ -174,7 +174,7 @@
         },
         {
           "h": 13,
-          "p": 1017
+          "p": 1018
         },
         {
           "h": 14,
@@ -239,8 +239,8 @@
         {
           "date": "1/7",
           "dow": "木",
-          "trend": "上昇",
-          "effect": "大"
+          "trend": "下降",
+          "effect": "中"
         },
         {
           "date": "1/8",
@@ -270,11 +270,11 @@
       "name": "磐田市"
     },
     "fukuroi": {
-      "announced": "02日06:00",
+      "announced": "02日12:00",
       "today": {
         "month": 1,
         "day": 2,
-        "trend": "下降",
+        "trend": "上昇",
         "effect": "中",
         "weather": "晴",
         "max_hpa": 1015,
@@ -507,8 +507,8 @@
         {
           "date": "1/7",
           "dow": "木",
-          "trend": "上昇",
-          "effect": "大"
+          "trend": "下降",
+          "effect": "中"
         },
         {
           "date": "1/8",
@@ -538,6 +538,6 @@
       "name": "袋井市"
     }
   },
-  "updated_at": "2027-01-02T10:33:07.076627+09:00",
-  "updated_label": "10:33"
+  "updated_at": "2027-01-02T13:33:06.795084+09:00",
+  "updated_label": "13:33"
 }
